@@ -1,3 +1,4 @@
+```
 var properties = {
   bs: 'box-sizing',
   pdg: 'padding',
@@ -86,3 +87,4 @@ var values = {
   ib: 'inline-block',
   blk: 'block',
 };
+```
